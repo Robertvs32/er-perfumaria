@@ -1,0 +1,407 @@
+/* ==========================================================
+   catalogo.css
+   Usa os tokens e componentes de home.css (header, menu,
+   modal, footer, .overlay, [hidden], .sem-scroll).
+   ========================================================== */
+
+/* ---------- Titulo ---------- */
+.catalogo__topo {
+    max-width: var(--largura-max);
+    margin: 0 auto;
+    padding: 32px var(--pad-pagina) 8px;
+}
+
+.catalogo__topo h1 {
+    margin: 0;
+    font-family: var(--fonte-titulo);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.1;
+}
+
+.catalogo__busca {
+    margin: 8px 0 0;
+    color: var(--cinza-600);
+}
+
+/* ---------- Layout geral ---------- */
+.catalogo {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 var(--pad-pagina) 64px;
+}
+
+/* ---------- Barra (botao de filtros + contagem) ---------- */
+.catalogo__barra {
+    grid-area: barra;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 0 18px;
+}
+
+.catalogo__btn-filtros {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    height: 44px;
+    padding: 0 18px;
+    background: var(--branco);
+    color: var(--preto);
+    border: 1px solid var(--preto);
+}
+
+.catalogo__btn-filtros:hover { background: var(--cinza-100); }
+
+.catalogo__contagem {
+    margin: 0;
+    color: var(--cinza-600);
+    font-size: 15px;
+}
+
+/* ---------- Painel de filtros (mobile: gaveta da esquerda) ---------- */
+.filtros {
+    grid-area: filtros;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    z-index: 50;
+    width: min(340px, 90vw);
+    overflow-y: auto;
+    background: var(--branco);
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: transform 0.3s ease, visibility 0s linear 0.3s;
+}
+
+.filtros.is-aberto {
+    transform: translateX(0);
+    visibility: visible;
+    transition: transform 0.3s ease;
+}
+
+.filtros form { padding: 20px 24px 0; }
+
+.filtros__topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.filtros__topo h2 {
+    margin: 0;
+    font-family: var(--fonte-titulo);
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.1;
+}
+
+.filtros__fechar {
+    width: 44px;
+    height: 44px;
+    margin-right: -10px;
+    background: none;
+    border: 0;
+    font-size: 32px;
+    line-height: 1;
+}
+
+.filtros__grupo {
+    min-width: 0;
+    margin: 0 0 26px;
+    padding: 0;
+    border: 0;
+}
+
+.filtros__grupo legend {
+    padding: 0;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.filtros__opcao {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 40px;
+    cursor: pointer;
+}
+
+.filtros__opcao input {
+    appearance: none;
+    -webkit-appearance: none;
+    flex: 0 0 20px;
+    width: 20px;
+    height: 20px;
+    margin: 0;
+    background: var(--branco);
+    border: 1px solid var(--preto);
+    cursor: pointer;
+}
+
+.filtros__opcao input:checked {
+    background: var(--preto) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5l3 3 6-7' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E") center / 14px no-repeat;
+}
+
+.filtros__preco {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.filtros__preco input {
+    width: 100%;
+    min-width: 0;
+    height: 44px;
+    padding: 0 12px;
+    font: inherit;
+    color: var(--texto);
+    background: var(--branco);
+    border: 1px solid var(--cinza-300);
+    border-radius: 0;
+}
+
+.filtros__preco input:focus { border-color: var(--preto); }
+
+.filtros__acoes {
+    position: sticky;
+    bottom: 0;
+    padding: 14px 0 20px;
+    background: var(--branco);
+}
+
+.filtros__aplicar {
+    width: 100%;
+    height: 52px;
+    background: var(--preto);
+    color: var(--branco);
+    border: 0;
+    font-weight: 500;
+}
+
+.filtros__aplicar:hover { opacity: 0.85; }
+
+.filtros__limpar {
+    display: block;
+    margin-top: 12px;
+    text-align: center;
+    font-size: 15px;
+    text-decoration: underline;
+}
+
+/* ---------- Grade de produtos ---------- */
+.grade {
+    grid-area: grade;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px 12px;
+}
+
+.grade__vazio {
+    grid-column: 1 / -1;
+    padding: 56px 0;
+    text-align: center;
+}
+
+.grade__vazio p { margin: 0 0 12px; }
+
+.grade__vazio a { text-decoration: underline; }
+
+.produto {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+/* slider de fotos */
+.produto__fotos {
+    position: relative;
+    aspect-ratio: 4 / 4;
+    overflow: hidden;
+    background: var(--cinza-100);
+}
+
+.produto__trilho {
+    display: flex;
+    height: 100%;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+}
+
+.produto__trilho::-webkit-scrollbar { display: none; }
+
+.produto__trilho img {
+    flex: 0 0 100%;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+
+.produto__seta {
+    position: absolute;
+    top: 50%;
+    width: 34px;
+    height: 34px;
+    margin-top: -17px;
+    padding: 0;
+    background: rgba(0, 0, 0, 0.92);
+    color: white;
+    border: 0;
+    border-radius: 50%;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.produto__seta--ant { left: 6px; }
+.produto__seta--prox { right: 6px; }
+
+.produto__seta[aria-disabled="true"] {
+    opacity: 0.35;
+    cursor: default;
+}
+
+/* no desktop as setas aparecem ao passar o mouse */
+@media (hover: hover) {
+    .produto__seta {
+        opacity: 0;
+        transition: opacity 0.2s ease;
+    }
+
+    .produto__fotos:hover .produto__seta,
+    .produto__fotos:focus-within .produto__seta { opacity: 1; }
+
+    .produto__fotos:hover .produto__seta[aria-disabled="true"],
+    .produto__fotos:focus-within .produto__seta[aria-disabled="true"] { opacity: 0.35; }
+}
+
+.produto__nome {
+    margin: 12px 0 2px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.produto__preco {
+    margin: 0 0 12px;
+    font-size: 15px;
+    color: var(--cinza-600);
+}
+
+.produto__add {
+    margin-top: auto;
+    height: 44px;
+    padding: 0 8px;
+    background: var(--preto);
+    color: var(--branco);
+    border: 0;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.produto__add:hover { opacity: 0.85; }
+
+/* ---------- Paginação ---------- */
+.paginacao {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 24px;
+}
+
+.paginacao__item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    height: 44px;
+    padding: 0 12px;
+    background: var(--branco);
+    color: var(--preto);
+    border: 1px solid var(--cinza-300);
+    font-size: 15px;
+    text-decoration: none;
+}
+
+a.paginacao__item:hover { border-color: var(--preto); }
+
+.paginacao__item.is-atual {
+    background: var(--preto);
+    color: var(--branco);
+    border-color: var(--preto);
+}
+
+.paginacao__item.is-desativado {
+    opacity: 0.35;
+    cursor: default;
+}
+
+.paginacao__reticencias {
+    min-width: 20px;
+    text-align: center;
+    color: var(--cinza-600);
+}
+
+/* ---------- Tablet ---------- */
+@media (min-width: 640px) {
+    .grade {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 32px 16px;
+    }
+}
+
+/* ---------- Desktop: filtros fixos na esquerda ---------- */
+@media (min-width: 1024px) {
+    .catalogo__topo { padding-top: 48px; }
+
+    .catalogo__topo h1 { 
+        font-size: 30px; 
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .catalogo {
+        display: grid;
+        grid-template-columns: 250px minmax(0, 1fr);
+        grid-template-areas:
+            "filtros barra"
+            "filtros grade";
+        column-gap: 40px;
+        align-items: start;
+    }
+
+    .catalogo__btn-filtros,
+    .filtros__fechar { display: none; }
+
+    .overlay#overlay-filtros { display: none !important; }
+
+    .filtros {
+        position: sticky;
+        top: calc(var(--altura-header) + 16px);
+        z-index: auto;
+        width: auto;
+        max-height: calc(100vh - var(--altura-header) - 32px);
+        transform: none;
+        visibility: visible;
+        transition: none;
+    }
+
+    .filtros form { padding: 12px 8px 0 0; }
+
+    .filtros__topo h2 { font-size: 22px; }
+
+    .filtros__acoes { position: static; padding-bottom: 8px; }
+
+    .grade { gap: 40px 20px; }
+}
