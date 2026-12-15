@@ -44,7 +44,7 @@ foreach (array_slice($CATEGORIAS, 0, 6) as $categoria) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
-    <title>Home</title>
+    <title>ER Perfumaria</title>
     <link rel="stylesheet" href="home.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -53,7 +53,7 @@ foreach (array_slice($CATEGORIAS, 0, 6) as $categoria) {
 <body>
 
     <!-- Barra de aviso -->
-    <div class="aviso">Entregas grátis em Guarulhos em ate 24h</div>
+    <div class="aviso">Entregas grátis em Guarulhos em até 24h</div>
 
     <!-- Header -->
     <header class="header">
@@ -143,7 +143,7 @@ foreach (array_slice($CATEGORIAS, 0, 6) as $categoria) {
 
     <!-- Footer -->
     <footer class="footer">
-        <p>2026 - Alemao Importados - Todos os direitos reservados.</p>
+        <p>2026 - ER Perfumaria - Todos os direitos reservados.</p>
     </footer>
 
     <!-- Modal do produto: escolher variacao e adicionar ao carrinho -->

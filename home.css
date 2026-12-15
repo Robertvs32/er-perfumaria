@@ -297,7 +297,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 
 /* ---------- Marcas (infinito e continuo) ---------- */
 .marcas {
-    max-width: var(--largura-max);
+    max-width: 100%;
     margin: 0 auto;
     padding: 18px 0;
 }
