@@ -15,7 +15,10 @@ $PRODUTOS = [
         'titulo' => 'Animale For Men',
         'categoria' => 'Importados',
         'genero' => 'masculino',
-        'fotos' => ['fotos_produtos/animale/imagem.png'],
+        'fotos' => [
+            'fotos_produtos/animale/imagem.png', 
+            'fotos_produtos/animale/imagem2.png'
+        ],
         'variacoes' => [
             ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 279.99, 'capa' => 'assets/produtos/1-100.jpg'],
         ],
@@ -155,7 +158,10 @@ $PRODUTOS = [
         'titulo' => 'Light Blue',
         'categoria' => 'Importados',
         'genero' => 'feminino',
-        'fotos' => ['fotos_produtos/lightblue/imagem.png'],
+        'fotos' => [
+            'fotos_produtos/lightblue/imagem.png',
+            'fotos_produtos/lightblue/imagem2.png'
+        ],
         'variacoes' => [
             ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 449.99, 'capa' => 'assets/produtos/15-100.jpg'],
         ],
@@ -172,7 +178,7 @@ $PRODUTOS = [
     ],
     [
         'id' => 17,
-        'titulo' => 'Amor amor',
+        'titulo' => 'Amor amor - Cacharel',
         'categoria' => 'Importados',
         'genero' => 'feminino',
         'fotos' => ['fotos_produtos/amor-amor/imagem.png'],
@@ -182,32 +188,32 @@ $PRODUTOS = [
     ],
     [
         'id' => 18,
-        'titulo' => 'Rouge Royal',
+        'titulo' => 'Rouge Royal - Marina de Bourbon',
         'categoria' => 'Importados',
         'genero' => 'feminino',
         'fotos' => ['fotos_produtos/marina-de-bourbon/imagem.png'],
         'variacoes' => [
-            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 319.99, 'capa' => 'assets/produtos/18-100.jpg'],
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 299.99, 'capa' => 'assets/produtos/18-100.jpg'],
         ],
     ],
     [
         'id' => 19,
-        'titulo' => 'Bleu Royal',
+        'titulo' => 'Bleu Royal - Marina de Bourbon',
         'categoria' => 'Importados',
         'genero' => 'feminino',
         'fotos' => ['fotos_produtos/bleu-royal-marina-de-bourbon/imagem.png'],
         'variacoes' => [
-            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 319.99, 'capa' => 'assets/produtos/19-100.jpg'],
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 299.99, 'capa' => 'assets/produtos/19-100.jpg'],
         ],
     ],
     [
         'id' => 20,
-        'titulo' => 'Classique',
+        'titulo' => 'Classique - Marina de Bourbon',
         'categoria' => 'Importados',
         'genero' => 'feminino',
         'fotos' => ['fotos_produtos/classique-marina-de-bourbon/imagem.png'],
         'variacoes' => [
-            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 319.99, 'capa' => 'assets/produtos/20-100.jpg'],
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 299.99, 'capa' => 'assets/produtos/20-100.jpg'],
         ],
     ],
     [
@@ -295,7 +301,11 @@ $PRODUTOS = [
         'titulo' => 'Nautica',
         'categoria' => 'Importados',
         'genero' => 'masculino',
-        'fotos' => ['fotos_produtos/nautica/imagem.png'],
+        'fotos' => [
+            'fotos_produtos/nautica/imagem.png',
+            'fotos_produtos/nautica/imagem2.png',
+            'fotos_produtos/nautica/imagem3.png'
+        ],
         'variacoes' => [
             ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 179.99, 'capa' => 'assets/produtos/29-100.jpg'],
         ],
@@ -308,16 +318,7 @@ $PRODUTOS = [
         'fotos' => ['fotos_produtos/joop-homme/imagem.png'],
         'variacoes' => [
             ['id_variacao' => 1, 'nome_variacao' => '125 ml', 'preco' => 239.99, 'capa' => 'assets/produtos/30-125.jpg'],
-        ],
-    ],
-    [
-        'id' => 31,
-        'titulo' => 'Joop Homme',
-        'categoria' => 'Importados',
-        'genero' => 'masculino',
-        'fotos' => ['fotos_produtos/joop-homme/imagem(1).png'],
-        'variacoes' => [
-            ['id_variacao' => 1, 'nome_variacao' => '200 ml', 'preco' => 319.99, 'capa' => 'assets/produtos/31-200.jpg'],
+            ['id_variacao' => 1, 'nome_variacao' => '200 ml', 'preco' => 319.99, 'capa' => 'assets/produtos/30-125.jpg'],
         ],
     ],
     [
@@ -942,6 +943,406 @@ $PRODUTOS = [
         'fotos' => ['fotos_produtos/brandCollection/806/500x500.png'],
         'variacoes' => [
             ['id_variacao' => 1, 'nome_variacao' => '25 ml', 'preco' => 99.90, 'capa' => 'assets/produtos/93-25.jpg'],
+        ],
+    ],
+    [
+        'id' => 94,
+        'titulo' => 'L\'Eau D\'Issey Pour Homme - Issey Miyake',
+        'categoria' => 'Importados',
+        'genero' => 'masculino',
+        'fotos' => [
+            'fotos_produtos/leau-pour-homme/imagem.png',
+            'fotos_produtos/leau-pour-homme/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '125 ml', 'preco' => 449.90, 'capa' => 'fotos_produtos/leau-pour-homme/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 95,
+        'titulo' => 'L\'Eau D\'Issey Pour Homme Intense - Issey Miyake',
+        'categoria' => 'Importados',
+        'genero' => 'masculino',
+        'fotos' => [
+            'fotos_produtos/leau-pour-homme-intense/imagem.png',
+            'fotos_produtos/leau-pour-homme-intense/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '125 ml', 'preco' => 449.90, 'capa' => 'fotos_produtos/leau-pour-homme-intense/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 96,
+        'titulo' => 'Midnight Fantasy',
+        'categoria' => 'Importados',
+        'genero' => 'feminino',
+        'fotos' => [
+            'fotos_produtos/midnight-fantasy/imagem.png',
+            'fotos_produtos/midnight-fantasy/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 279.90, 'capa' => 'fotos_produtos/midnight-fantasy/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 97,
+        'titulo' => 'Delilah Pour Femme',
+        'categoria' => 'Árabes',
+        'genero' => 'feminino',
+        'fotos' => [
+            'fotos_produtos/delilah-pour-femme/imagem.png',
+            'fotos_produtos/delilah-pour-femme/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 269.90, 'capa' => 'fotos_produtos/delilah/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 98,
+        'titulo' => 'Victorioso',
+        'categoria' => 'Árabes',
+        'genero' => 'masculino',
+        'fotos' => [
+            'fotos_produtos/victorioso/imagem.png',
+            'fotos_produtos/victorioso/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 249.90, 'capa' => 'fotos_produtos/victorioso/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 99,
+        'titulo' => 'Liquid Brun - French Avenue',
+        'categoria' => 'Árabes',
+        'genero' => 'masculino',
+        'fotos' => [
+            'fotos_produtos/liquid-brun/imagem.png',
+            'fotos_produtos/liquid-brun/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 359.90, 'capa' => 'fotos_produtos/liquid-brun/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 100,
+        'titulo' => 'Sabah Al Ward',
+        'categoria' => 'Árabes',
+        'genero' => 'masculino',
+        'fotos' => [
+            'fotos_produtos/sabah-al-ward/imagem.png',
+            'fotos_produtos/sabah-al-ward/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 279.90, 'capa' => 'fotos_produtos/sabah-al-ward/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 101,
+        'titulo' => 'Kenz Al Malik',
+        'categoria' => 'Árabes',
+        'genero' => 'masculino',
+        'fotos' => [
+            'fotos_produtos/kenz-al-malik/imagem.png',
+            'fotos_produtos/kenz-al-malik/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 269.90, 'capa' => 'fotos_produtos/kenz-al-malik/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 102,
+        'titulo' => 'United Dreams - Live Free',
+        'categoria' => 'Importados',
+        'genero' => 'feminino',
+        'fotos' => [
+            'fotos_produtos/united-dreams-live-free/imagem.png',
+            'fotos_produtos/united-dreams-live-free/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 119.90, 'capa' => 'fotos_produtos/united-dreams-live-freek/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 103,
+        'titulo' => 'United Dreams - Stay Positive',
+        'categoria' => 'Importados',
+        'genero' => 'feminino',
+        'fotos' => [
+            'fotos_produtos/united-dreams-stay-positive/imagem.png',
+            'fotos_produtos/united-dreams-stay-positive/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 119.90, 'capa' => 'fotos_produtos/united-dreams-stay-positive/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 104,
+        'titulo' => 'Bareeq Al Dhahab',
+        'categoria' => 'Árabes',
+        'genero' => 'masculino',
+        'fotos' => [
+            'fotos_produtos/bareeq-al-dhahab/imagem.png',
+            'fotos_produtos/bareeq-al-dhahab/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 259.90, 'capa' => 'fotos_produtos/bareeq-al-dhahab/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 105,
+        'titulo' => 'Eletric Seduction - Antonio Banderas',
+        'categoria' => 'Importados',
+        'genero' => 'feminino',
+        'fotos' => [
+            'fotos_produtos/eletric-seduction/imagem.png',
+            'fotos_produtos/eletric-seduction/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 249.90, 'capa' => 'fotos_produtos/eletric-seduction/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 106,
+        'titulo' => 'Emeer',
+        'categoria' => 'Árabes',
+        'genero' => 'unissex',
+        'fotos' => [
+            'fotos_produtos/emeer/imagem.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 379.90, 'capa' => 'assets/produtos/15-100.jpg'],
+        ],
+    ],
+    [
+        'id' => 107,
+        'titulo' => 'Lonkoom RedShell',
+        'categoria' => 'Árabes',
+        'genero' => 'feminino',
+        'fotos' => [
+            'fotos_produtos/lonkoom-redshell/imagem.png',
+            'fotos_produtos/lonkoom-redshell/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 199.90, 'capa' => 'fotos_produtos/lonkoom-redshell/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 108,
+        'titulo' => 'Black Seduction - Antonio Banderas',
+        'categoria' => 'Importados',
+        'genero' => 'feminino',
+        'fotos' => [
+            'fotos_produtos/black-seduction/imagem.png',
+            'fotos_produtos/black-seduction/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '200 ml', 'preco' => 269.90, 'capa' => 'fotos_produtos/black-seduction/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 109,
+        'titulo' => 'Attar Al Wesal Gold',
+        'categoria' => 'Árabes',
+        'genero' => 'feminino',
+        'fotos' => [
+            'fotos_produtos/attar-al-wesal-gold/imagem.png',
+            'fotos_produtos/attar-al-wesal-gold/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 299.90, 'capa' => 'fotos_produtos/attar-al-wesal-gold/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 110,
+        'titulo' => 'Vulcan Feu - French Avenue',
+        'categoria' => 'Árabes',
+        'genero' => 'unissex',
+        'fotos' => [
+            'fotos_produtos/vulcan-feu/imagem.png',
+            'fotos_produtos/vulcan-feu/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 379.90, 'capa' => 'fotos_produtos/vulcan-feu/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 111,
+        'titulo' => 'Attar Al Wesal',
+        'categoria' => 'Árabes',
+        'genero' => 'masculino',
+        'fotos' => [
+            'fotos_produtos/attar-al-wesal/imagem.png',
+            'fotos_produtos/attar-al-wesal/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 279.90, 'capa' => 'fotos_produtos/attar-al-wesal/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 113,
+        'titulo' => 'Al Noble Wazeer',
+        'categoria' => 'Árabes',
+        'genero' => 'masculino',
+        'fotos' => [
+            'fotos_produtos/al-noble-wazeer/imagem.png',
+            'fotos_produtos/al-noble-wazeer/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 339.90, 'capa' => 'fotos_produtos/al-noble-wazeer/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 114,
+        'titulo' => 'Davidoff Cool Water',
+        'categoria' => 'Importados',
+        'genero' => 'masculino',
+        'fotos' => [
+            'fotos_produtos/davidoff-cool-water/imagem.png',
+            'fotos_produtos/davidoff-cool-water/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '200 ml', 'preco' => 279.90, 'capa' => 'fotos_produtos/davidoff-cool-water/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 115,
+        'titulo' => 'Gabriela Sabatini',
+        'categoria' => 'Importados',
+        'genero' => 'feminino',
+        'fotos' => [
+            'fotos_produtos/gabriela-sabatini/imagem.png',
+            'fotos_produtos/gabriela-sabatini/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '60 ml', 'preco' => 169.90, 'capa' => 'fotos_produtos/gabriela-sabatini/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 116,
+        'titulo' => 'Brand Collection 153 - Inspirado no Le Male de Jean Paul Gaultier',
+        'categoria' => 'Brand Collection',
+        'genero' => 'masculino',
+        'fotos' => [
+            'fotos_produtos/brandCollection/153/imagem.png',
+            'fotos_produtos/brandCollection/153/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '25 ml', 'preco' => 99.90, 'capa' => 'fotos_produtos/brandCollection/153/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 117,
+        'titulo' => 'Arabic collection - A009 Ametista',
+        'categoria' => 'Árabes',
+        'genero' => 'masculino',
+        'fotos' => [
+            'fotos_produtos/arabic-collection-a009/imagem.png',
+            'fotos_produtos/arabic-collection-a009/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '25 ml', 'preco' => 79.90, 'capa' => 'assets/produtos/55-25.jpg'],
+        ],
+    ],
+    [
+        'id' => 118,
+        'titulo' => 'Diesel Feminine',
+        'categoria' => 'Importados',
+        'genero' => 'feminino',
+        'fotos' => ['fotos_produtos/diesel-feminine/imagem.png'],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 129.90, 'capa' => 'assets/produtos/55-25.jpg'],
+        ],
+    ],
+    [
+        'id' => 119,
+        'titulo' => 'Diesel Masculine',
+        'categoria' => 'Importados',
+        'genero' => 'masculino',
+        'fotos' => ['fotos_produtos/diesel-masculine/imagem.png'],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 129.90, 'capa' => 'assets/produtos/55-25.jpg'],
+        ],
+    ],
+    [
+        'id' => 120,
+        'titulo' => 'Fakhar Lattafa',
+        'categoria' => 'Árabes',
+        'genero' => 'feminino',
+        'fotos' => [
+            'fotos_produtos/fakhar-lattafa-platin/imagem.png',
+            'fotos_produtos/fakhar-lattafa-platin/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 269.90, 'capa' => 'assets/produtos/55-25.jpg'],
+        ],
+    ],
+    [
+        'id' => 121,
+        'titulo' => 'Pink Eclipse',
+        'categoria' => 'Árabes',
+        'genero' => 'feminino',
+        'fotos' => [
+            'fotos_produtos/pink-eclipse/imagem.png',
+            'fotos_produtos/pink-eclipse/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 289.90, 'capa' => 'fotos_produtos/pink-sclipse/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 122,
+        'titulo' => 'Al Areeq Gold',
+        'categoria' => 'Árabes',
+        'genero' => 'unissex',
+        'fotos' => ['fotos_produtos/al-areeq-gold/imagem.png'],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 279.90, 'capa' => 'fotos_produtos/al-areeq-gold/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 123,
+        'titulo' => 'Les Fleuers Camellia',
+        'categoria' => 'Importados',
+        'genero' => 'feminino',
+        'fotos' => ['fotos_produtos/les-fleuers/imagem.png'],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 259.90, 'capa' => 'fotos_produtos/les-fleuers/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 124,
+        'titulo' => 'Queen of Temptation Passion',
+        'categoria' => 'Árabes',
+        'genero' => 'feminino',
+        'fotos' => [
+            'fotos_produtos/queen-temptation-passion/imagem.png',
+            'fotos_produtos/queen-temptation-passion/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 119.90, 'capa' => 'fotos_produtos/queen-temptation/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 125,
+        'titulo' => 'Intrude',
+        'categoria' => 'Árabes',
+        'genero' => 'feminino',
+        'fotos' => ['fotos_produtos/intrude/imagem.png'],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 279.90, 'capa' => 'fotos_produtos/queen-temptation/imagem.png'],
+        ],
+    ],
+    [
+        'id' => 126,
+        'titulo' => 'Light Blue Pour Homme',
+        'categoria' => 'Importados',
+        'genero' => 'masculino',
+        'fotos' => [
+            'fotos_produtos/lightblue-pourhomme/imagem.png',
+            'fotos_produtos/lightblue-pourhomme/imagem2.png'
+        ],
+        'variacoes' => [
+            ['id_variacao' => 1, 'nome_variacao' => '100 ml', 'preco' => 449.99, 'capa' => 'assets/produtos/15-100.jpg'],
         ],
     ],
 ];
